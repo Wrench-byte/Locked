@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For the bella</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body style="display: block; margin-left: auto; margin-right: auto; text-align: center;">
+    <img src="images/Welcome.gif" alt="" style="width: 200px;">
+    <br><br>
+    <div>
+        <p>Это альбом, созданный с целью наполнить его со временем захватывающими историями</p>
+        <h3 id="text1" style="display: none;">Так, где начинать, может быть здесь?)</h3>
+        <video id="video1" src="images/video (35).mp4" style="display: none; margin-left: auto; margin-right: auto;" onclick="Entrar()" ></video><br>
+        <img src="images/cute.gif" alt="">
+
+    </div>
+
+
+
+
+</body>
+<script>
+
+function esconder() {
+    let text1 = document.getElementById('text1')
+    let video1 = document.getElementById('video1')
+   text1.style.display = 'none'
+    
+}
+setTimeout(mostrar, 7000)
+
+
+function mostrar() {
+    video1.style.display = 'block'
+    
+    text1.style.display = 'block'
+}
+
+function Entrar() {
+   window.open("first.html")
+   window.close()
+}
+
+
+
+
+</script>
+</html>
